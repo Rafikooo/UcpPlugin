@@ -1,0 +1,13 @@
+# Delete these routes and define your own shop routes here
+
+sylius_ucp_static_welcome:
+    path: /static-welcome/{name}
+    defaults:
+        _controller: Sylius\UcpPlugin\Controller\GreetingController::staticallyGreetAction
+        name: ~
+
+sylius_ucp_dynamic_welcome:
+    path: /dynamic-welcome/{name}
+    defaults:
+        _controller: Sylius\UcpPlugin\Controller\GreetingController::dynamicallyGreetAction
+        name: ~

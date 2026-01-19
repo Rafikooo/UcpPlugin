@@ -1,0 +1,5 @@
+sylius_ucp_admin:
+    resource: "@SyliusUcpPlugin/config/routes/admin.yaml"
+
+sylius_ucp_shop:
+    resource: "@SyliusUcpPlugin/config/routes/shop.yaml"
