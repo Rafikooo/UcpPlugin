@@ -8,8 +8,15 @@
         "test-appication"
     ],
     "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../McpServerPlugin"
+        }
+    ],
     "require": {
         "php": "^8.2",
+        "sylius/mcp-server-plugin": "^1.0",
         "sylius/sylius": "^2.0"
     },
     "require-dev": {

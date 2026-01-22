@@ -17,6 +17,23 @@ final class Configuration implements ConfigurationInterface
         $treeBuilder = new TreeBuilder('sylius_ucp');
         $rootNode = $treeBuilder->getRootNode();
 
+        $rootNode
+            ->children()
+                ->scalarNode('default_channel_code')
+                    ->defaultValue('FASHION_WEB')
+                    ->cannotBeEmpty()
+                ->end()
+                ->scalarNode('default_locale_code')
+                    ->defaultValue('en_US')
+                    ->cannotBeEmpty()
+                ->end()
+                ->scalarNode('platform_profile_url')
+                    ->defaultValue('')
+                    ->info('URL to the platform profile for MCP binding. Leave empty if not using MCP.')
+                ->end()
+            ->end()
+        ;
+
         return $treeBuilder;
     }
 }
