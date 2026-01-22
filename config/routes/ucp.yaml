@@ -1,0 +1,11 @@
+# UCP Discovery endpoint
+sylius_ucp_discovery:
+    path: /.well-known/ucp
+    controller: Sylius\UcpPlugin\Discovery\Controller\WellKnownController
+    methods: [GET]
+
+# UCP Checkout endpoints (REST Binding)
+sylius_ucp_checkout_create:
+    path: /ucp/v1/checkouts
+    controller: Sylius\UcpPlugin\Binding\Rest\Controller\CheckoutController::create
+    methods: [POST]
